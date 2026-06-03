@@ -5,7 +5,7 @@ export const carsData = [
         alt: "A Ferrari car",
     },
     {
-        tags: "ford",
+        tags: "fordGT",
         image: "ford.jpg",
         alt: "A Ford car",
     },
@@ -20,7 +20,7 @@ export const carsData = [
         alt: "A Pagani car",
     },
     {
-        tags: "viper",
+        tags: "dodgeViper",
         image: "viper.jpg",
         alt: "A Viper car",
     },
