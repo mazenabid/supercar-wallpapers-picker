@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+
+<head>
+	<title>supercars</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+	<main>
+		<section class="container">
+			<form>
+                <label for="supercars">Choose a Wallpaper:</label>
+                <select id="supercars">
+                    <optgroup label="Italian">
+                        <option value="ferrari">Ferrari</option>
+                        <option value="lamborghini">Lamborghini</option>
+                        <option value="pagani" selected>Pagani</option>
+                    </optgroup>
+                    <optgroup label="American">
+                        <option value="fordGT">Ford GT</option>
+                        <option value="dodgeViper">Dodge Viper</option>
+                    </optgroup>
+                </select>
+				<button type="submit">Reveal My Supercar</button>
+                <div class="car-reveal" id="car-reveal"></div>
+			</form>
+		</section>
+	</main>
+	<script src="index.js" type="module"></script>
+</body>
+
+</html>
